@@ -744,6 +744,12 @@
       font-size: 12px;
       overflow-wrap: anywhere;
     }
+    .archive-note {
+      border-left: 2px solid var(--accent-2);
+      color: var(--muted);
+      font-size: 12px;
+      padding-left: 10px;
+    }
     .tags {
       display: flex;
       flex-wrap: wrap;
@@ -981,7 +987,7 @@
     <div class="wrap footer-inner">
       <div class="footer-links">
         <span>&copy; 2026 Disclosure Archive.</span>
-        <span class="footer-updated">Last updated November 20, 2026, 17:08 UTC</span>
+        <span class="footer-updated">Last updated November 30, 2026, 09:00 UTC</span>
         <a href="/contact.html">Contact</a>
         <a href="/legal.html">Legal / Impressum</a>
         <a href="/privacy.html">Privacy</a>
@@ -1097,7 +1103,7 @@
     function searchable(doc) {
       return [
         doc.title, doc.agency, doc.incident_date, doc.incident_location,
-        doc.description,
+        doc.description, doc.archive_note,
         doc.summary?.quick_summary, doc.summary?.overview,
         ...(doc.summary?.mysterious_uap_element || []).map((item) => item.text || item.label),
         ...(doc.summary?.detailed_contents || []).map((item) => item.text || item.label),
@@ -1415,6 +1421,7 @@
               <div class="muted">${esc([doc.agency, doc.incident_date, doc.incident_location].filter(Boolean).join(" | "))}</div>
               ${renderTags(doc.tags)}
               <p class="record-description">${esc(recordDescription(doc))}</p>
+              ${doc.archive_note ? `<p class="archive-note"><strong>Archive note:</strong> ${esc(doc.archive_note)}</p>` : ""}
               ${actionLinks(doc)}
               ${renderDetails(doc)}
             </div>

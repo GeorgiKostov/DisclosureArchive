@@ -1,6 +1,6 @@
 {
   "schema": "disclosurearchive.public_site.v1",
-  "generated_at": "2026-11-20T17:08:18+00:00",
+  "generated_at": "2026-11-30T09:00:13+00:00",
   "document_count": 521,
   "release_groups": [
     {
@@ -133864,6 +133864,7 @@
         ],
         "source_note": "Summary generated locally from the entire indexed source text for this document. Source mix: 18 native PDF text chunks. OCR text may contain recognition errors; verify important points against the source file."
       },
+      "archive_note": "The official catalog dates this incident 11/13/57. The report form on PDF page 3 gives 'Date of information: 3 Nov 57' and 'Date of report: 13 Nov 57', and the witness statements on PDF pages 4-6 place both sightings on 3 November 1957, at about 0230 and about 2000 local time. The catalog date is shown as published.",
       "related_documents": [
         {
           "doc_id": "5ee303b16c14c0e3",
