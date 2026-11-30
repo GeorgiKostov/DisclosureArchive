@@ -1,6 +1,6 @@
 {
   "schema": "disclosurearchive.public_site.v1",
-  "generated_at": "2026-11-30T09:00:13+00:00",
+  "generated_at": "2026-11-30T09:24:30+00:00",
   "document_count": 521,
   "release_groups": [
     {
@@ -133531,16 +133531,16 @@
       ],
       "locations": [
         {
-          "location_id": "07e9e1fa134459346ab18e5e",
+          "location_id": "8649df8deecb8a5f1c9dffa9",
           "chunk_id": null,
           "raw_location": "New Mexico",
-          "normalized_location": "New Mexico",
-          "latitude": 34.5199,
-          "longitude": -105.8701,
-          "precision": "region",
-          "confidence": 0.4,
+          "normalized_location": "Trinity Site, White Sands Proving Grounds, New Mexico (report location)",
+          "latitude": 33.6773,
+          "longitude": -106.4754,
+          "precision": "base",
+          "confidence": 0.8,
           "source_kind": "metadata",
-          "method": "incident_location_gazetteer"
+          "method": "official_description_override"
         }
       ],
       "tags": [
