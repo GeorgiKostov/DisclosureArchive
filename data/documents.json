@@ -1,6 +1,6 @@
 {
   "schema": "disclosurearchive.public_site.v1",
-  "generated_at": "2026-12-11T19:40:53+00:00",
+  "generated_at": "2026-12-11T19:50:27+00:00",
   "document_count": 602,
   "release_groups": [
     {
@@ -188,7 +188,7 @@
       "tags": [
         "War Department",
         "D.C.",
-        "Videos",
+        "Audio",
         "Air Force",
         "Radar contact",
         "Unidentified object"
@@ -1682,7 +1682,7 @@
       "tags": [
         "War Department",
         "Massachusetts",
-        "Videos",
+        "Audio",
         "Edward Ruppelt",
         "Air Force",
         "Unidentified object"
@@ -3389,7 +3389,7 @@
       "tags": [
         "NASA",
         "Cislunar Space",
-        "Videos",
+        "Audio",
         "Apollo",
         "Lights",
         "Moon"
@@ -6562,7 +6562,7 @@
         "NASA",
         "1969",
         "Texas",
-        "Videos",
+        "Audio",
         "Flight operations",
         "Apollo",
         "Lights",
@@ -37359,7 +37359,7 @@
       "tags": [
         "NASA",
         "Cislunar Space",
-        "Videos",
+        "Audio",
         "Apollo",
         "Lights",
         "Moon"
@@ -37662,7 +37662,7 @@
       "tags": [
         "NASA",
         "Low Earth Orbit",
-        "Videos"
+        "Audio"
       ],
       "summary": {
         "doc_id": "9ac4b2f2687d26db",
@@ -38168,7 +38168,7 @@
       "tags": [
         "NASA",
         "Low Earth Orbit",
-        "Videos",
+        "Audio",
         "Lights"
       ],
       "summary": {
@@ -38683,7 +38683,7 @@
       "tags": [
         "NASA",
         "Low Earth Orbit",
-        "Videos",
+        "Audio",
         "Lights"
       ],
       "summary": {
@@ -39275,7 +39275,7 @@
       "tags": [
         "NASA",
         "Low Earth Orbit",
-        "Videos"
+        "Audio"
       ],
       "summary": {
         "doc_id": "773c29b728d7efc4",
@@ -39786,7 +39786,7 @@
       "tags": [
         "NASA",
         "North Atlantic Ocean",
-        "Videos"
+        "Audio"
       ],
       "summary": {
         "doc_id": "fd3673a8dc730acc",
@@ -74734,7 +74734,7 @@
       "tags": [
         "NASA",
         "1962",
-        "Videos",
+        "Audio",
         "Unidentified object",
         "Astronauts"
       ],
@@ -74908,7 +74908,7 @@
       "tags": [
         "NASA",
         "Texas",
-        "Videos",
+        "Audio",
         "Apollo"
       ],
       "summary": {
@@ -75072,7 +75072,7 @@
       "tags": [
         "NASA",
         "Texas",
-        "Videos",
+        "Audio",
         "Apollo"
       ],
       "summary": {
@@ -84808,7 +84808,7 @@
       "tags": [
         "NASA",
         "Texas",
-        "Videos",
+        "Audio",
         "Light flash phenomena",
         "Lights",
         "Apollo"
@@ -84965,7 +84965,7 @@
       "tags": [
         "NASA",
         "Texas",
-        "Videos",
+        "Audio",
         "Light flash phenomena",
         "Lights",
         "Apollo"
@@ -85095,7 +85095,7 @@
       "tags": [
         "NASA",
         "Texas",
-        "Videos",
+        "Audio",
         "Lunar observation",
         "Light flash phenomena",
         "Lights",
@@ -85298,7 +85298,7 @@
       "tags": [
         "NASA",
         "Texas",
-        "Videos",
+        "Audio",
         "Lunar observation",
         "Light flash phenomena",
         "Lights",
@@ -116637,7 +116637,7 @@
       "tags": [
         "War Department",
         "Massachusetts",
-        "Videos",
+        "Audio",
         "Edward Ruppelt",
         "Air Force",
         "Unidentified object",
@@ -162433,7 +162433,7 @@
       "tags": [
         "War Department",
         "D.C.",
-        "Videos",
+        "Audio",
         "Air Force",
         "Radar contact",
         "Unidentified object",
@@ -162616,7 +162616,7 @@
       "tags": [
         "War Department",
         "D.C.",
-        "Videos",
+        "Audio",
         "Air Force",
         "Radar",
         "Aircraft"
@@ -162788,7 +162788,7 @@
       "tags": [
         "War Department",
         "D.C.",
-        "Videos",
+        "Audio",
         "Air Force",
         "Radar",
         "Aircraft",
